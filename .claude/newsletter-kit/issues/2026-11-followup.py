@@ -8,27 +8,32 @@ I = "images/newsletter/2026-11-followup/"
 JAN = "https://luma.com/8dw5uukd"
 DONATE = "https://www.every.org/spiritofthefrontrange?donateTo=spiritofthefrontrange#/donate/card"
 SIGNAL = "https://signal.group/#CjQKICvNS6sz0wFOPD_OpHM4JbDEeOJriw-hIhcTZbB55oxGEhCOMWzDyVm3fmWdTSE-jx7K"
+GIVES = "https://mtyc.co/8w3cxf"
 NYLAND = "Nyland Cohousing Community, 3525 Nyland Way, Lafayette, CO 80026"
 
 body = "".join([
-    banner(I + "header.jpg", "So Many Thanks — Solidarity Supper, November 24", 600, 320),
+    banner(I + "thank-you.jpg", "Thank you", 600, 320),
     lead("Dear Ones,"),
+    rule("So Many Thanks", 26),
     p("Thank you so much for joining SPIRIT’s first Solidarity Supper: for listening, for caring for one another, for nourishing our community heart with your presence. We are so grateful to our esteemed guests for being so generous with their wisdom, hearts, and passion – and for showing us how we can support their important work in the world.", 16),
-    photo(I + "elders.jpg", "Six of the supper’s honored guests and hosts standing together, smiling, beneath string lights.", 341, "Our esteemed guests · November 24"),
+    photo(I + "elders.jpg", "Six of the supper’s honored guests and hosts standing together, smiling, beneath string lights.", 341),
     p("We give thanks to the Buffalo Nation, MASA Seed Foundation, Grama Grass, and Sarah D’Antoni for feeding us so deliciously. We also give thanks to the Nyland Community for hosting us in their beautifully-tended space.", 28),
-    photo(I + "long-table-pair.jpg", "Two views down the long supper table at Nyland: neighbors eating and talking under string lights.", 371, "The long table · Nyland Community"),
+    photo(I + "long-table-pair.jpg", "Two views down the long supper table at Nyland: neighbors eating and talking under string lights.", 371),
     p("We still remember the Lakota Sundance thank-you song lifting up the field of our hearts as we took another step closer to the solidarity that makes us real family to each other. On we walk together.", 28),
 
     rule("Solidarity Follow-Through"),
     lead("Beloved Council Members:", 24),
     p("If you'd like to keep supporting our esteemed guests and their work, here is where you can give, connect, or get involved with deep respect for their time and available energy:", 14),
     people([
-        ("Mary Amber Martinez Yellow Horse", a("303WEAREHERE@GMAIL.COM", "mailto:303WEAREHERE@GMAIL.COM") + "<br>" + a("Support with ColoradoGivesDay&nbsp;→", "https://mtyc.co/8w3cxf")),
-        ("Chief Lee Plenty Wolf", a("Connect on Facebook&nbsp;→", "https://www.facebook.com/share/1DbdEAdDgf/?mibextid=wwXIfr") + "<br>Sweat lodges on Saturdays at 1pm, Lyons"),
-        ("Ivan Looking Horse", a("(605)&nbsp;863&#8209;1454", "tel:+16058631454") + " &amp; partner Uma " + a("(605)&nbsp;407&#8209;1246", "tel:+16054071246")),
-        ("Gloria Yellow Horse", a("g_yellowhorse@hotmail.com", "mailto:g_yellowhorse@hotmail.com")),
-        ("Paul Harney Soderman and Greg", a("ancestralhealingcircle.org", "http://ancestralhealingcircle.org/") + "<br>Sweats monthly in East Boulder"),
+        ("Mary Amber Martinez Yellow Horse", a("303WEAREHERE@GMAIL.COM", "mailto:303WEAREHERE@GMAIL.COM") + "<br>Support with ColoradoGivesDay: " + a("https://mtyc.co/8w3cxf", GIVES)),
     ]),
+    note("Colorado Gives Day · December 8", "Colorado Gives Day is next week, which makes this a timely moment to give. Mary Amber’s link supports Hear Us Now See Us Now, a Native-led nonprofit rooted in Boulder County that brings Native youth, elders, and families together through cultural education, storytelling, and community events. This is their first year as their own 501(c)(3). " + a("Give to Hear Us Now See Us Now&nbsp;→", GIVES), top=6),
+    people([
+        ("Chief Lee Plenty Wolf", a("facebook.com/share/1DbdEAdDgf", "https://www.facebook.com/share/1DbdEAdDgf/?mibextid=wwXIfr") + ", Sweat lodges on Saturdays at 1pm Lyons"),
+        ("Ivan Looking Horse", a("(605)863&#8209;1454", "tel:+16058631454") + " &amp; partner Uma " + a("(605)407&#8209;1246", "tel:+16054071246")),
+        ("Gloria Yellow Horse", a("g_yellowhorse@hotmail.com", "mailto:g_yellowhorse@hotmail.com")),
+        ("Paul Harney Soderman and Greg", a("ancestralhealingcircle.org", "http://ancestralhealingcircle.org/") + ", Sweats monthly in East Boulder"),
+    ], top=14),
     p("To stay in active dialogue with their work and our future conversations, you can join The Front Range Commons Signal group " + a("here", SIGNAL) + ".", 22),
     p("We were grateful to share our last Solidarity Supper with our friend Tubby Love who hosted a fundraiser event for The Four Winds Foundation, an organization dedicated to providing humanitarian aid and support to Indigenous families living below the poverty line on the Pine Ridge Reservation. You can contribute toward that fundraiser " + a("here", "https://kindbee.com/fundraisers/four-winds-foundation") + "."),
     p("Here are other ways to follow through on those good thoughts and support Native-led initiatives, collated with devotion by our dear Taishya Adams:"),
@@ -36,13 +41,13 @@ body = "".join([
     banner(I + "calls-to-action.jpg", "Calls to Solidarity Action!", 600, 230, top=36),
     group_label("City of Boulder", 30),
     items([
-        ("Tribal/Indigenous Reconciliation Strategy 2027 – 2030", "https://bouldercolorado.gov/projects/citywide-strategic-plan-2027-2030",
+        ("Tribal/Indigenous Reconciliation Strategy 2027 - 2030", "https://bouldercolorado.gov/projects/citywide-strategic-plan-2027-2030",
          "Proposed at City of Boulder Strategic Planning Community Meeting.",
          ["Land Back for Tribes AND Indigenous led organizations in Service Area III and beyond",
           "Co-management with governmental agencies on public lands and beyond",
           "Reparations for Indigenous people"]),
         ("Ft. Chambers and Poor Farm Concept Plan", "https://bouldercolorado.gov/fort-chambers-poor-farm-concept-plan", None, None),
-        ("Harvest of All First Nations – Programs &amp; Botanic Garden", "https://hafnco.org/", None, None),
+        ("Harvest of All First Nations - Programs &amp; Botanic Garden", "https://hafnco.org/", None, None),
     ]),
     group_label("Boulder County", 18),
     items([
@@ -64,10 +69,7 @@ body = "".join([
 
     rule("SPIRIT of the Front Range", 28),
     p("Our next Solidarity Supper is Friday, January 8, at 5pm at Nyland Community again, where we will hold a council with elders and honored guests on Neighborhood Resiliency.", 22),
-    datecard("JAN", "8", "Neighborhood Resiliency", "Solidarity Supper &amp; Council", "Friday, January 8 · 5 PM", NYLAND,
-             cal_google=gcal("Solidarity Supper: Neighborhood Resiliency Council", "20270109T000000Z", "20270109T040000Z",
-                             "A long-table dinner and council with elders and honored guests on Neighborhood Resiliency, hosted by SPIRIT of the Front Range.\n\n" + JAN, NYLAND),
-             cal_ics="calendar-files/solidarity-supper-2027-01-08.ics"),
+    photo(I + "solidarity-suppers-flyer.jpg", "Solidarity Suppers and Resilience Council: Come to the table, and come to listen. Nov 24 Cultural Resiliency, Jan 8 Neighborhood Resiliency, Feb 9 Food Systems Resiliency. 5 to 9 PM, Nyland Cohousing, Lafayette. Sliding scale, free to $200.", 512, top=26, href=JAN),
     p("Is there an elder you believe should be on that council? We welcome your input! Send us an email at " + a("admin@spiritofthefrontrange.org", "mailto:admin@spiritofthefrontrange.org") + ".", 24),
     p("You can get your tickets for the next Solidarity Supper here."),
     button("Join Us", JAN, top=22),
@@ -78,7 +80,7 @@ body = "".join([
     p("Thank you to everyone who cooked, cleaned, set up, and showed up! We hope to greet you around the table again soon.", 28),
     signoff("In solidarity and gratitude,", "Sarah, Josie, and Benjamin",
             'SPIRIT of the Front Range, 501(c)3<br><a href="https://www.spiritofthefrontrange.org" style="color:#7E4226; text-decoration:underline;">www.spiritofthefrontrange.org</a>'),
-    note("P.S.", "Our dear friend and colleague, Taishya Adams, shared some additional resources we weren’t able to include in this email. You can explore and learn thanks to her generous curation " + a("here", "https://docs.google.com/document/d/1_YHZZ7mIJzU23k81hH6fiGXHTWXedSawcqkKw88ls8g/edit?usp=sharing") + "."),
+    note("PS.", "Our dear friend and colleague, Taishya Adams, shared some additional resources we weren’t able to include in this email. You can explore and learn thanks to her generous curation " + a("here", "https://docs.google.com/document/d/1_YHZZ7mIJzU23k81hH6fiGXHTWXedSawcqkKw88ls8g/edit?usp=sharing") + "."),
 ])
 
 for l in build("newsletter-suppers-followup-2026-11", "So Many Thanks", body): print("  ", l)
