@@ -5,14 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:solidarity-supper-jan@spiritofthefrontrange.org
-DTSTAMP:20261118T000000Z
+DTSTAMP:20261130T000000Z
+SEQUENCE:1
 DTSTART:20270109T000000Z
 DTEND:20270109T040000Z
-SUMMARY:Solidarity Supper — January 8
-LOCATION:Front Range\, Colorado — location to be announced.
-DESCRIPTION:Save the date for the next SPIRIT of the Front Range Solidarit
- y Supper. Program\, councilmembers\, and location details are forthcoming
- .\n\nhttps://luma.com/zj98skou
-URL:https://luma.com/zj98skou
+SUMMARY:Solidarity Supper: Neighborhood Resiliency Council
+LOCATION:Nyland Cohousing Community\, 3525 Nyland Way\, Lafayette\, CO 80026
+DESCRIPTION:A long-table dinner and council with elders and honored guests
+  on Neighborhood Resiliency\, hosted by SPIRIT of the Front Range.\n\nhttp
+ s://luma.com/8dw5uukd
+URL:https://luma.com/8dw5uukd
 END:VEVENT
 END:VCALENDAR
