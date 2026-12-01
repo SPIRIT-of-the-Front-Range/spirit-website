@@ -1,0 +1,28 @@
+<!doctype html>
+<!-- Section-banner template for SPIRIT newsletters. Rendered to JPG by render-banner.sh.
+     Query params: img (absolute file:// or https URL), eyebrow, title, italic (optional),
+     pos (CSS background-position, default "center"), dim (0-1 overall darkening, default .35) -->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,300&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#16120e;overflow:hidden}
+  #b{position:absolute;inset:0;background-size:cover}
+  #d{position:absolute;inset:0}
+  #g{position:absolute;inset:0;background:linear-gradient(180deg,rgba(22,18,14,0) 0%,rgba(22,18,14,.25) 40%,rgba(22,18,14,.88) 100%)}
+  #t{position:absolute;left:60px;right:60px;bottom:52px;color:#FBF3DC}
+  .e{display:inline-block;border-left:4px solid #E8B58A;background:rgba(22,18,14,.55);padding:9px 14px 8px 16px;
+     font:500 22px/1 'JetBrains Mono',monospace;letter-spacing:.2em;text-transform:uppercase;color:#E8B58A;margin-bottom:26px}
+  .h{font:800 92px/.95 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;margin:0}
+  .i{font:italic 300 88px/1.05 'Fraunces',serif;letter-spacing:-.02em;margin:4px 0 0}
+</style></head><body>
+<div id="b"></div><div id="d"></div><div id="g"></div>
+<div id="t"><div class="e" id="e"></div><p class="h" id="h"></p><p class="i" id="i"></p></div>
+<script>
+  const q=new URLSearchParams(location.search);
+  b.style.backgroundImage=`url("${q.get('img')}")`;
+  b.style.backgroundPosition=q.get('pos')||'center';
+  d.style.background=`rgba(22,18,14,${q.get('dim')||.35})`;
+  e.textContent=q.get('eyebrow')||''; if(!q.get('eyebrow')) e.style.display='none';
+  h.textContent=q.get('title')||'';
+  i.textContent=q.get('italic')||''; if(!q.get('italic')) i.style.display='none';
+</script></body></html>

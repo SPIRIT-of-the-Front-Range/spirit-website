@@ -1,0 +1,5 @@
+<!doctype html>
+<!-- Renders a newsletter preview at true phone width (headless Chrome cannot go below ~500px,
+     so we frame it in a 390px iframe). Usage: phone-frame.html?src=../NAME.preview.html&h=8000 -->
+<html><body style="margin:0;background:#fff"><iframe id="f" width="390" style="border:0;display:block"></iframe>
+<script>const q=new URLSearchParams(location.search);f.src=q.get('src');f.height=q.get('h')||8000;</script></body></html>
