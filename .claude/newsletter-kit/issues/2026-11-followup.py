@@ -27,7 +27,7 @@ body = "".join([
     people([
         ("Mary Amber Martinez Yellow Horse", a("303WEAREHERE@GMAIL.COM", "mailto:303WEAREHERE@GMAIL.COM") + "<br>" + a("Support with ColoradoGivesDay&nbsp;→", GIVES)),
     ]),
-    note("Colorado Gives Day · December 8", "Colorado Gives Day is next week, which makes this a timely moment to give. Mary Amber’s link supports Hear Us Now See Us Now, a Native-led nonprofit rooted in Boulder County that brings Native youth, elders, and families together through cultural education, storytelling, and community events. This is their first year as their own 501(c)(3). " + a("Give to Hear Us Now See Us Now&nbsp;→", GIVES), top=6),
+    note("Colorado Gives Day · Dec&nbsp;8", "Colorado Gives Day is next week, which makes this a timely moment to give. Mary Amber’s link supports Hear Us Now See Us Now, a Native-led nonprofit rooted in Boulder County that brings Native youth, elders, and families together through cultural education, storytelling, and community events. This is their first year as their own 501(c)(3). " + a("Give to Hear Us Now See Us Now&nbsp;→", GIVES), top=6),
     people([
         ("Chief Lee Plenty Wolf", a("Connect on Facebook&nbsp;→", "https://www.facebook.com/share/1DbdEAdDgf/?mibextid=wwXIfr") + "<br>Sweat lodges on Saturdays at 1pm, Lyons"),
         ("Ivan Looking Horse", a("(605)&nbsp;863&#8209;1454", "tel:+16058631454") + " &amp; partner Uma " + a("(605)&nbsp;407&#8209;1246", "tel:+16054071246")),
