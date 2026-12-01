@@ -25,14 +25,14 @@ body = "".join([
     lead("Beloved Council Members:", 24),
     p("If you'd like to keep supporting our esteemed guests and their work, here is where you can give, connect, or get involved with deep respect for their time and available energy:", 14),
     people([
-        ("Mary Amber Martinez Yellow Horse", a("303WEAREHERE@GMAIL.COM", "mailto:303WEAREHERE@GMAIL.COM") + "<br>Support with ColoradoGivesDay: " + a("https://mtyc.co/8w3cxf", GIVES)),
+        ("Mary Amber Martinez Yellow Horse", a("303WEAREHERE@GMAIL.COM", "mailto:303WEAREHERE@GMAIL.COM") + "<br>" + a("Support with ColoradoGivesDay&nbsp;→", GIVES)),
     ]),
     note("Colorado Gives Day · December 8", "Colorado Gives Day is next week, which makes this a timely moment to give. Mary Amber’s link supports Hear Us Now See Us Now, a Native-led nonprofit rooted in Boulder County that brings Native youth, elders, and families together through cultural education, storytelling, and community events. This is their first year as their own 501(c)(3). " + a("Give to Hear Us Now See Us Now&nbsp;→", GIVES), top=6),
     people([
-        ("Chief Lee Plenty Wolf", a("facebook.com/share/1DbdEAdDgf", "https://www.facebook.com/share/1DbdEAdDgf/?mibextid=wwXIfr") + ", Sweat lodges on Saturdays at 1pm Lyons"),
-        ("Ivan Looking Horse", a("(605)863&#8209;1454", "tel:+16058631454") + " &amp; partner Uma " + a("(605)407&#8209;1246", "tel:+16054071246")),
+        ("Chief Lee Plenty Wolf", a("Connect on Facebook&nbsp;→", "https://www.facebook.com/share/1DbdEAdDgf/?mibextid=wwXIfr") + "<br>Sweat lodges on Saturdays at 1pm, Lyons"),
+        ("Ivan Looking Horse", a("(605)&nbsp;863&#8209;1454", "tel:+16058631454") + " &amp; partner Uma " + a("(605)&nbsp;407&#8209;1246", "tel:+16054071246")),
         ("Gloria Yellow Horse", a("g_yellowhorse@hotmail.com", "mailto:g_yellowhorse@hotmail.com")),
-        ("Paul Harney Soderman and Greg", a("ancestralhealingcircle.org", "http://ancestralhealingcircle.org/") + ", Sweats monthly in East Boulder"),
+        ("Paul Harney Soderman and Greg", a("ancestralhealingcircle.org", "http://ancestralhealingcircle.org/") + "<br>Sweats monthly in East Boulder"),
     ], top=14),
     p("To stay in active dialogue with their work and our future conversations, you can join The Front Range Commons Signal group " + a("here", SIGNAL) + ".", 22),
     p("We were grateful to share our last Solidarity Supper with our friend Tubby Love who hosted a fundraiser event for The Four Winds Foundation, an organization dedicated to providing humanitarian aid and support to Indigenous families living below the poverty line on the Pine Ridge Reservation. You can contribute toward that fundraiser " + a("here", "https://kindbee.com/fundraisers/four-winds-foundation") + "."),
